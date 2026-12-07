@@ -16,7 +16,7 @@ const CONFIG = {
 
   SITE_LABEL: "Sprite Tracker — sprites-tracker.vercel.app",
 
-  STORAGE_KEY: "fnSpriteTracker:v3",
+  STORAGE_KEY: "fnSpriteTracker:v4",
 };
 
 // Theme presentation -------------------------------------------------------
@@ -35,6 +35,7 @@ const THEMES = {
   trickortreat: { label: "Trick or Treat", color: "#f97316" },
   fortune:      { label: "Fortune",        color: "#f59e0b" },
   cursed:       { label: "Cursed",         color: "#a855f7" },
+  infinite:     { label: "Infinite",       color: "#22d3ee" },
 };
 
 const RARITY = {
@@ -528,68 +529,68 @@ const CREATURES = [
   {
     key: "halfpeeld", name: "Halfpeel'd", rarity: "rare",
     ability: "Marks nearby eliminations on the map, with the radius increasing per level.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "halfpeeld_basic.png", fortune: "halfpeeld_fortune.png", cursed: "halfpeeld_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "halfpeeld_basic.png", gold: "halfpeeld_gold.png", fortune: "halfpeeld_fortune.png", cursed: "halfpeeld_cursed.png" },
   },
   {
     key: "barryofish", name: "Barry O'Fish", rarity: "rare",
     ability: "Reduces sprint stamina drain when in water. Grants Slap effect at level 5.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "barryofish_basic.png", fortune: "barryofish_fortune.png", cursed: "barryofish_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "barryofish_basic.png", gold: "barryofish_gold.png", fortune: "barryofish_fortune.png", cursed: "barryofish_cursed.png" },
   },
   {
     key: "repete", name: "Re-Pete", rarity: "rare",
     ability: "Increases your reload speed. Sometimes, reloading will also refund your ammo.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "repete_basic.png", fortune: "repete_fortune.png", cursed: "repete_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "repete_basic.png", gold: "repete_gold.png", fortune: "repete_fortune.png", cursed: "repete_cursed.png" },
   },
   {
     key: "wayfinder", name: "Wayfinder", rarity: "rare",
     ability: "Reveals nearby Sprites and grants additional items when opening Buried Chests.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "wayfinder_basic.png", fortune: "wayfinder_fortune.png", cursed: "wayfinder_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "wayfinder_basic.png", gold: "wayfinder_gold.png", fortune: "wayfinder_fortune.png", cursed: "wayfinder_cursed.png" },
   },
   {
     key: "exmarks", name: "Exmarks", rarity: "epic",
     ability: "Reveals nearby Treasure Maps and Wanted Posters. Spawns a Treasure Map at level 5.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "exmarks_basic.png", fortune: "exmarks_fortune.png", cursed: "exmarks_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "exmarks_basic.png", gold: "exmarks_gold.png", fortune: "exmarks_fortune.png", cursed: "exmarks_cursed.png" },
   },
   {
     key: "chester", name: "Chester", rarity: "epic",
     ability: "Chance to get extra loot when opening Treasure Chests. Also nullifies fall damage.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "chester_basic.png", fortune: "chester_fortune.png", cursed: "chester_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "chester_basic.png", gold: "chester_gold.png", fortune: "chester_fortune.png", cursed: "chester_cursed.png" },
   },
   {
     key: "lilsquibbly", name: "Lil' Squibbly", rarity: "epic",
     ability: "Automatically fishes a Fishing Hole when you jump into it and grants additional items.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "lilsquibbly_basic.png", fortune: "lilsquibbly_fortune.png", cursed: "lilsquibbly_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "lilsquibbly_basic.png", gold: "lilsquibbly_gold.png", fortune: "lilsquibbly_fortune.png", cursed: "lilsquibbly_cursed.png" },
   },
   {
     key: "kelper", name: "Kelper", rarity: "epic",
     ability: "Replenishes your health over time when you're in water. Amount healed increases per level.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "kelper_basic.png", fortune: "kelper_fortune.png", cursed: "kelper_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "kelper_basic.png", gold: "kelper_gold.png", fortune: "kelper_fortune.png", cursed: "kelper_cursed.png" },
   },
   {
     key: "lilflacko", name: "Lil' Flacko", rarity: "legendary",
     ability: "Creates a small shockwave when you land, which knocks back enemies. Knockback strength increased per level.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "lilflacko_basic.png", fortune: "lilflacko_fortune.png", cursed: "lilflacko_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "lilflacko_basic.png", gold: "lilflacko_gold.png", fortune: "lilflacko_fortune.png", cursed: "lilflacko_cursed.png" },
   },
   {
     key: "liluzivertjr", name: "Lil' Uzi Vert Jr.", rarity: "legendary",
-    ability: "Restoring Shields grants the Chug Splash effect, with cooldown decreasing per level.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "liluzivertjr_basic.png", fortune: "liluzivertjr_fortune.png", cursed: "liluzivertjr_cursed.png" },
+    ability: "Restoring Shields grants the Chug Splash effect, with cooldown decreased per level.",
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "liluzivertjr_basic.png", gold: "liluzivertjr_gold.png", fortune: "liluzivertjr_fortune.png", cursed: "liluzivertjr_cursed.png" },
   },
   {
     key: "plundarrgh", name: "Plundarrgh", rarity: "mythic",
     ability: "Grants increased movement and pickaxe speed when opening chests.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "plundarrgh_basic.png", fortune: "plundarrgh_fortune.png", cursed: "plundarrgh_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "plundarrgh_basic.png", gold: "plundarrgh_gold.png", fortune: "plundarrgh_fortune.png", cursed: "plundarrgh_cursed.png" },
   },
   {
     key: "transpondersnail", name: "Transponder Snail", rarity: "legendary",
@@ -608,14 +609,14 @@ const CREATURES = [
   {
     key: "squiplash", name: "Squiplash", rarity: "epic",
     ability: "When you're low health, deploys a healing smoke bomb.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "squiplash_basic.png", fortune: "squiplash_fortune.png", cursed: "squiplash_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "squiplash_basic.png", gold: "squiplash_gold.png", fortune: "squiplash_fortune.png", cursed: "squiplash_cursed.png" },
   },
   {
     key: "minimiku", name: "Mini Miku", rarity: "mythic",
     ability: "Drops a Friendship Bubble when you emote with another player.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "minimiku_basic.png", fortune: "minimiku_fortune.png", cursed: "minimiku_cursed.png" },
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "minimiku_basic.png", gold: "minimiku_gold.png", fortune: "minimiku_fortune.png", cursed: "minimiku_cursed.png" },
   },
   {
     key: "zee", name: "Zee", rarity: "mythic",
@@ -625,18 +626,92 @@ const CREATURES = [
     baseOnly: true,
   },
   {
-    key: "siroscar", name: "Sir Oscar the Second", rarity: "epic",
+    key: "siroscar", name: "Sir Oscar the Second", rarity: "legendary",
+    ability: "Boosts Pickaxe damage and grants a temporary speed boost when your Shield breaks. Pickaxe damage and speed boost increase per level.",
+    rates: { base: null, gold: null, fortune: null, cursed: null },
+    icons: { base: "siroscar_basic.png", gold: "siroscar_gold.png", fortune: "siroscar_fortune.png", cursed: "siroscar_cursed.png" },
+  },
+  // ── Season 4 ("Infinite") ──────────────────────────────────────────────────
+  {
+    key: "stitchup", name: "Stitchup", rarity: "rare",
+    ability: "Gain more heals, with more per level up.",
+    rates: { base: null, infinite: null },
+    icons: { base: "stitchup_basic.png", infinite: "stitchup_infinite.png" },
+  },
+  {
+    key: "specks", name: "Specks", rarity: "rare",
+    ability: "Sprites in your inventory get a percentage of any Sprite XP you gain.",
+    rates: { base: null, infinite: null },
+    icons: { base: "specks_basic.png", infinite: "specks_infinite.png" },
+  },
+  {
+    key: "fixem", name: "Fixem", rarity: "rare",
+    ability: "Gain more heals, with more per level up.",
+    rates: { base: null, infinite: null },
+    icons: { base: "fixem_basic.png", infinite: "fixem_infinite.png" },
+  },
+  {
+    key: "durrry", name: "Durrry", rarity: "epic",
+    ability: "Grants you a chance to find food when looting containers, plus food gives bonus heals. Chance to find food increases per level.",
+    rates: { base: null, infinite: null },
+    icons: { base: "durrry_basic.png", infinite: "durrry_infinite.png" },
+  },
+  {
+    key: "maddival", name: "Maddival", rarity: "epic",
+    ability: "Drops a Shield Bubble Jr. when your shield breaks.",
+    rates: { base: null, infinite: null },
+    icons: { base: "maddival_basic.png", infinite: "maddival_infinite.png" },
+  },
+  {
+    key: "burdie", name: "Burdie", rarity: "epic",
+    ability: "Teammates near you also get some healing whenever you use a healing consumable.",
+    rates: { base: null, infinite: null },
+    icons: { base: "burdie_basic.png", infinite: "burdie_infinite.png" },
+  },
+  {
+    key: "nox", name: "Nox", rarity: "legendary",
+    ability: "Reduces all cooldown and recharge times.",
+    rates: { base: null, infinite: null },
+    icons: { base: "nox_basic.png", infinite: "nox_infinite.png" },
+  },
+  {
+    key: "noxoutoftime", name: "Nox (Out of Time)", rarity: "legendary",
+    ability: "Reduces all cooldown and recharge times.",
+    rates: { base: null },
+    icons: { base: "noxoutoftime_basic.png" },
+    baseOnly: true,
+  },
+  {
+    key: "cammo", name: "Cammo", rarity: "legendary",
+    ability: "Grants ammo with each level up, with eliminations dropping ammo at max level.",
+    rates: { base: null, infinite: null },
+    icons: { base: "cammo_basic.png", infinite: "cammo_infinite.png" },
+  },
+  {
+    key: "dirk", name: "Dirk", rarity: "legendary",
+    ability: "Grants cloak when crouched for a few seconds, with cloaked duration increasing per level.",
+    rates: { base: null, infinite: null },
+    icons: { base: "dirk_basic.png", infinite: "dirk_infinite.png" },
+  },
+  {
+    key: "fin", name: "Fin", rarity: "mythic",
+    ability: "When max level, allows you to equip two Infinite items when you're Infinite.",
+    rates: { base: null, infinite: null },
+    icons: { base: "fin_basic.png", infinite: "fin_infinite.png" },
+  },
+  // ── S1 late addition (returning in S4) ────────────────────────────────────
+  {
+    key: "peekypeely", name: "Peeky Peely", rarity: "rare",
     ability: "Ability not yet revealed.",
-    rates: { base: null, fortune: null, cursed: null },
-    icons: { base: "siroscar_basic.png", fortune: "siroscar_fortune.png", cursed: "siroscar_cursed.png" },
-    unreleased: true,
+    rates: { base: null, gold: null, gummy: null, galaxy: null, holofoil: null },
+    icons: { base: "peekypeely_basic.png", gold: "peekypeely_gold.png", gummy: "peekypeely_gummy.png", galaxy: "peekypeely_galaxy.png", holofoil: "peekypeely_holofoil.png" },
   },
 ];
 
 // Expand creatures -> flat sprite list (stable order = encode/decode order) ---
-const THEME_ORDER = ["base", "gold", "gummy", "galaxy", "holofoil", "rift", "gem", "quack", "cheat", "loothacker", "bountyhunter", "trickortreat", "fortune", "cursed"];
+const THEME_ORDER = ["base", "gold", "gummy", "galaxy", "holofoil", "rift", "gem", "quack", "cheat", "loothacker", "bountyhunter", "trickortreat", "fortune", "cursed", "infinite"];
 // Themes currently live in-game. Add new ones here as Epic releases them.
-const RELEASED_THEMES = new Set(["base", "gold", "gummy", "galaxy", "holofoil", "gem", "rift", "quack", "cheat", "loothacker", "bountyhunter", "trickortreat", "fortune", "cursed"]);
+const RELEASED_THEMES = new Set(["base", "gold", "gummy", "galaxy", "holofoil", "gem", "rift", "quack", "cheat", "loothacker", "bountyhunter", "trickortreat", "fortune", "cursed", "infinite"]);
 
 const SPRITES = (() => {
   const out = [];

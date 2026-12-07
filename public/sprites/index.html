@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sprite Tracker · Fortnite Ch. 7 S3</title>
-  <meta name="description" content="Fan-made collection tracker for Fortnite Chapter 7 Season 3 Sprites." />
+  <title>Sprite Tracker · Fortnite Ch. 7 S4</title>
+  <meta name="description" content="Fan-made collection tracker for Fortnite Chapter 7 Season 4 Sprites." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
@@ -18,7 +18,7 @@
         <div class="glyph">👾</div>
         <div>
           <h1>Sprite Tracker</h1>
-          <div class="sub">Fortnite Ch. 7 · S3</div>
+          <div class="sub">Fortnite Ch. 7 · S4</div>
         </div>
       </div>
 
@@ -51,10 +51,26 @@
 
   <!-- Season switcher -->
   <div class="season-bar" id="seasonBar">
-    <button class="season-tab active" data-season="3">
+    <button class="season-tab active" data-season="4">
+      <div class="stab-head">
+        <span class="stab-badge">S4</span>
+        <span class="stab-label">Infinite</span>
+      </div>
+      <div class="stab-stats">
+        <div class="stab-metric">
+          <span class="stab-metric-label">Collected</span>
+          <span class="stab-metric-val" id="s4TabCol"><b>0</b> / 0</span>
+        </div>
+        <div class="stab-metric">
+          <span class="stab-metric-label">Mastered</span>
+          <span class="stab-metric-val" id="s4TabMas"><b>0</b> / 0</span>
+        </div>
+      </div>
+    </button>
+    <button class="season-tab" data-season="3">
       <div class="stab-head">
         <span class="stab-badge">S3</span>
-        <span class="stab-label">Treasure Hunters</span>
+        <span class="stab-label">Treasure Hunters — Archive</span>
       </div>
       <div class="stab-stats">
         <div class="stab-metric">
@@ -132,6 +148,7 @@
         <button class="chip" data-theme="trickortreat" aria-pressed="false" style="--chip-c:#f97316">Trick or Treat</button>
         <button class="chip" data-theme="fortune" aria-pressed="false" style="--chip-c:#f59e0b">Fortune</button>
         <button class="chip" data-theme="cursed" aria-pressed="false" style="--chip-c:#a855f7">Cursed</button>
+        <button class="chip" data-theme="infinite" aria-pressed="false" style="--chip-c:#22d3ee">Infinite</button>
       </div>
     </div>
 
